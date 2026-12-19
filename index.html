@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nepi Gacha — Official Releases &amp; Game Packs</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e14;
+      --panel: #131823;
+      --border: #232b3d;
+      --text: #e8ecf4;
+      --muted: #98a2b8;
+      --accent: #7aa2ff;
+      --green: #3ddc97;
+      --amber: #f5b971;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    main { max-width: 980px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { margin-bottom: 36px; border-bottom: 1px solid var(--border); padding-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    h2 { margin: 36px 0 14px; font-size: 1.25rem; }
+    .subtitle { color: var(--muted); margin: 0; }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    .badge-default { color: var(--green); border-color: rgba(61,220,151,.35); background: rgba(61,220,151,.08); }
+    .badge-opt { color: var(--accent); border-color: rgba(122,162,255,.35); background: rgba(122,162,255,.08); }
+    .badge-soon { color: var(--amber); border-color: rgba(245,185,113,.35); background: rgba(245,185,113,.08); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .meta { color: var(--muted); font-size: 0.85rem; margin: 4px 0; }
+    table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+    th { color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    tr:last-child td { border-bottom: none; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.82rem; color: #c7d4f5; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    .mono-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.86rem;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Nepi Gacha</h1>
+      <p class="subtitle">Official release portal &amp; signed modular game-pack metadata. Closed-source proprietary software.</p>
+    </header>
+
+    <section>
+      <h2>Application Downloads</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Windows Desktop</h3>
+          <p><span class="badge badge-soon">Packaging Pending</span></p>
+          <p class="meta">Independent application release channel. Updates never force re-downloading installed game packs.</p>
+        </div>
+        <div class="card">
+          <h3>Android</h3>
+          <p><span class="badge badge-soon">Coming Soon</span></p>
+          <p class="meta">Mobile variant packs with Android Keystore key protection and offline operation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Modular Game Packs</h2>
+      <p class="meta">Genshin Impact is installed by default on clean installations. All other game packs are optional and downloaded independently.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Game</th>
+            <th>Patch</th>
+            <th>Package</th>
+            <th>Encrypted Size</th>
+            <th>Default</th>
+            <th>Release</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Genshin Impact</strong></td>
+            <td><code>7.3</code></td>
+            <td><code>7.3.1</code></td>
+            <td>1.56 MB</td>
+            <td><span class="badge badge-default">Installed</span></td>
+            <td>
+              <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-genshin-7.3">Release</a> ·
+              <a href="changelogs/genshin-7.3.md">Changelog</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Honkai: Star Rail</strong></td>
+            <td><code>4.7</code></td>
+            <td><code>4.7.1</code></td>
+            <td>0.26 MB</td>
+            <td><span class="badge badge-opt">Optional</span></td>
+            <td>
+              <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-hsr-4.7">Release</a> ·
+              <a href="changelogs/hsr-4.7.md">Changelog</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Wuthering Waves</strong></td>
+            <td><code>3.8</code></td>
+            <td><code>3.8.1</code></td>
+            <td>0.27 MB</td>
+            <td><span class="badge badge-opt">Optional</span></td>
+            <td>
+              <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-wuwa-3.8">Release</a> ·
+              <a href="changelogs/wuwa-3.8.md">Changelog</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Zenless Zone Zero</strong></td>
+            <td><code>3.4</code></td>
+            <td><code>3.4.1</code></td>
+            <td>0.30 MB</td>
+            <td><span class="badge badge-opt">Optional</span></td>
+            <td>
+              <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-zzz-3.4">Release</a> ·
+              <a href="changelogs/zzz-3.4.md">Changelog</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Signed Update Manifest</h2>
+      <div class="mono-box">
+        <div><strong>Channel:</strong> <code>stable</code> (seq <code>1</code>)</div>
+        <div><strong>Manifest URL:</strong> <a href="manifest/stable.json"><code>https://nepimeshi.github.io/NepiGacha-Releases/manifest/stable.json</code></a></div>
+        <div><strong>Signature URL:</strong> <a href="manifest/stable.json.sig"><code>https://nepimeshi.github.io/NepiGacha-Releases/manifest/stable.json.sig</code></a></div>
+        <div><strong>Schema URL:</strong> <a href="manifest/schema.json"><code>https://nepimeshi.github.io/NepiGacha-Releases/manifest/schema.json</code></a></div>
+        <div><strong>Signing Key ID:</strong> <code>nepi-release-2026-01</code> (Ed25519)</div>
+        <div><strong>Package Encryption:</strong> <code>AES-256-GCM</code> (per-package key)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Installation &amp; Update Policy</h2>
+      <ul class="meta">
+        <li>Automatic update checks run every 72 hours at startup or when opening a game, using the signed manifest above.</li>
+        <li>A manual <strong>Check for Updates</strong> action bypasses the 72-hour interval.</li>
+        <li>Updates validate Ed25519 signatures, SHA-256 checksums, schema compatibility, and database integrity in a staging directory before atomic activation.</li>
+        <li>Previous working game packs are retained for automatic rollback on failure. User inventory and saved teams are stored separately.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Support Nepi Gacha</h2>
+      <p class="meta">
+        Nepi Gacha is a free project built with the help of you guys. To help keep the site, servers, and game updates coming, donations are greatly appreciated!
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Asset</th>
+            <th>Network</th>
+            <th>Address</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>BTC</strong></td>
+            <td>Bitcoin</td>
+            <td><code>bc1q94hhvl2el957z5z5y0tuh2umra5gze2p2uyz07</code></td>
+          </tr>
+          <tr>
+            <td><strong>BNB</strong></td>
+            <td>BNB Smart Chain (BEP20)</td>
+            <td><code>0xcef301F37CBE1a97C8c9130d8401AE24da1072A2</code></td>
+          </tr>
+          <tr>
+            <td><strong>ETH</strong></td>
+            <td>Ethereum Mainnet (ERC20)</td>
+            <td><code>0xcef301F37CBE1a97C8c9130d8401AE24da1072A2</code></td>
+          </tr>
+          <tr>
+            <td><strong>USDT</strong></td>
+            <td>Ethereum Mainnet (ERC20)</td>
+            <td><code>0xcef301F37CBE1a97C8c9130d8401AE24da1072A2</code></td>
+          </tr>
+          <tr>
+            <td><strong>USDT</strong></td>
+            <td>TRON (TRC20)</td>
+            <td><code>TUUsKYeifSGDW8LUXhm1CabfxGSYbmjLvR</code></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="meta" style="margin-top: 8px;">Please double-check the network before sending. Thank you for supporting the project!</p>
+      <div class="card" style="margin-top: 14px;">
+        <h3>Steam — Gift Cards &amp; Items</h3>
+        <p class="meta">Prefer Steam? You can also support the project with a Steam gift card or items via <a href="https://steamcommunity.com/id/Itsyume/"><code>https://steamcommunity.com/id/Itsyume/</code></a>.</p>
+      </div>
+    </section>
+
+    <footer>
+      Nepi Gacha &copy; 2026 Nepimeshi. Public distribution metadata only — no source code or plaintext databases are hosted here.
+    </footer>
+  </main>
+</body>
+</html>

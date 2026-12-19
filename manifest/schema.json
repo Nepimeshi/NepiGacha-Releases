@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nepimeshi.github.io/NepiGacha-Releases/manifest/schema.json",
+  "title": "Nepi Gacha Signed Release Manifest",
+  "type": "object",
+  "required": ["manifestVersion", "manifestSeq", "channel", "updatedAt", "signingKeyId", "application", "games", "signature"],
+  "properties": {
+    "manifestVersion": { "type": "integer", "minimum": 1 },
+    "manifestSeq": { "type": "integer", "minimum": 1 },
+    "channel": { "type": "string", "enum": ["stable", "beta"] },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "signingKeyId": { "type": "string" },
+    "signature": { "type": "string" },
+    "application": {
+      "type": "object",
+      "properties": {
+        "windows": { "type": ["object", "null"] },
+        "android": { "type": ["object", "null"] }
+      }
+    },
+    "games": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "gameId", "displayName", "installedByDefault", "gamePatch",
+          "packageVersion", "schemaVersion", "minAppVersion", "releaseTag",
+          "updateType", "fullPackageUrl", "sha256", "sizeBytes",
+          "encryptionAlg", "signatureUrl", "changelogUrl"
+        ],
+        "properties": {
+          "gameId": { "type": "string" },
+          "displayName": { "type": "string" },
+          "installedByDefault": { "type": "boolean" },
+          "gamePatch": { "type": "string" },
+          "packageVersion": { "type": "string" },
+          "schemaVersion": { "type": "string" },
+          "minAppVersion": { "type": "string" },
+          "releaseTag": { "type": "string" },
+          "updateType": { "type": "string", "enum": ["full", "incremental", "asset_only", "repair"] },
+          "fullPackageUrl": { "type": "string", "format": "uri" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "sizeBytes": { "type": "integer", "minimum": 1 },
+          "encryptionAlg": { "type": "string" },
+          "encryptionKeyId": { "type": ["string", "null"] },
+          "signatureUrl": { "type": "string", "format": "uri" },
+          "changelogUrl": { "type": "string", "format": "uri" }
+        }
+      }
+    }
+  }
+}

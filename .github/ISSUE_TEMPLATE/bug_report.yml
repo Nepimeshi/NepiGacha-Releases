@@ -1,0 +1,67 @@
+name: Bug Report
+description: Report a bug or issue in Nepi Gacha
+title: "[Bug]: "
+labels: ["bug", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing Nepi Gacha! Please **do not** upload private API keys, personal data, or unredacted sensitive logs.
+  - type: input
+    id: app_version
+    attributes:
+      label: Application Version
+      placeholder: "e.g., 0.1.0-beta.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: active_game
+    attributes:
+      label: Active Game
+      options:
+        - Genshin Impact
+        - Honkai: Star Rail
+        - Zenless Zone Zero
+        - Wuthering Waves
+        - General / Application
+    validations:
+      required: true
+  - type: input
+    id: game_version
+    attributes:
+      label: Game Patch / Package Version
+      placeholder: "e.g., Patch 7.3 (Package 7.3.1)"
+    validations:
+      required: false
+  - type: input
+    id: screen
+    attributes:
+      label: Screen or Feature Affected
+      placeholder: "e.g., Game Library, Team Builder, Support Page"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction Steps
+      placeholder: "1. Open...\n2. Click...\n3. Observe..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized Logs (optional)
+      description: Remove any personal paths or credentials before pasting.
+      render: text
