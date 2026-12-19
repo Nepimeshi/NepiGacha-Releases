@@ -1,11 +1,11 @@
 # Genshin Impact — Patch 7.3
 
-- **Package Version:** `7.3.1`
+- **Package Version:** `7.3.3`
 - **Release Tag:** `data-genshin-7.3`
 - **Schema Version:** `1.6.0`
-- **Package Size:** 1,631,644 bytes (1.56 MB)
-- **Encryption:** `aes-256-gcm` (`cek-genshin-7.3.1`)
-- **SHA-256:** `5dadd7934ea6ad858f1afdbfe16c2e05aecf0ae4a6a37c21ef851d3fcfb44409`
+- **Package Size:** 61,805,409 bytes (58.94 MB)
+- **Encryption:** `none` (`none`)
+- **SHA-256:** `297f57b3c948d2001c566e39d1361d1fb7b84634bcb413af0e0e9307fc6588d3`
 - **Signing Key ID:** `nepi-release-2026-01`
 
 ## Notes

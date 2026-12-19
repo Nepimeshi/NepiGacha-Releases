@@ -1,11 +1,11 @@
 # Wuthering Waves — Patch 3.8
 
-- **Package Version:** `3.8.1`
+- **Package Version:** `3.8.3`
 - **Release Tag:** `data-wuwa-3.8`
 - **Schema Version:** `1.6.0`
-- **Package Size:** 279,449 bytes (0.27 MB)
-- **Encryption:** `aes-256-gcm` (`cek-wuwa-3.8.1`)
-- **SHA-256:** `2d81d4c386e156e7e56cd57e52f26c93b20e0754ba830f199af4081f370b94a5`
+- **Package Size:** 32,495,300 bytes (30.99 MB)
+- **Encryption:** `none` (`none`)
+- **SHA-256:** `8b7090e1851db2483f21c07fa49b03859c023ffaf582786a0ce7441bde4add23`
 - **Signing Key ID:** `nepi-release-2026-01`
 
 ## Notes

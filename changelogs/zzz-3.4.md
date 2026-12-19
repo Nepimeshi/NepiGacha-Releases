@@ -1,11 +1,11 @@
 # Zenless Zone Zero — Patch 3.4
 
-- **Package Version:** `3.4.1`
+- **Package Version:** `3.4.3`
 - **Release Tag:** `data-zzz-3.4`
 - **Schema Version:** `1.6.0`
-- **Package Size:** 309,918 bytes (0.30 MB)
-- **Encryption:** `aes-256-gcm` (`cek-zzz-3.4.1`)
-- **SHA-256:** `dc1bd02341764d882ca84aeaf4f3b4203368e81ffe88c3fa3e7241c2f1e39a6c`
+- **Package Size:** 14,402,914 bytes (13.74 MB)
+- **Encryption:** `none` (`none`)
+- **SHA-256:** `b9482ae707a52557c6d77afaf2ae1fc7ea6845fd223de6d7c700da878ef6e659`
 - **Signing Key ID:** `nepi-release-2026-01`
 
 ## Notes
