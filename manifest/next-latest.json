@@ -1,10 +1,10 @@
 {
     "version":  "1.0.0",
-    "notes":  "Nepi Gacha Next v1.0.0 (Windows x64) — Offline companion for Genshin Impact, Honkai: Star Rail, Wuthering Waves, and Zenless Zone Zero.",
-    "pub_date":  "2026-12-21T06:48:05Z",
+    "notes":  "Nepi Gacha Next v1.0.0 (Windows x64) — Offline companion for Genshin Impact, Honkai: Star Rail, Wuthering Waves, and Zenless Zone Zero. Fixes fresh-install game discovery, live download progress, and package installation.",
+    "pub_date":  "2026-12-21T07:29:07Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlFDM3lZank1VG9LaXF1ZTAyVFI4YUJ2SUhYRHl0R1FYSS9QQkRjYkZQZkJGdVIrenp5VzdXZ0NLbjVuQkVnU0x0YzZEaWtyWHZ4NEI2ZTBnYlJkbXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM1NjI2CWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMApEUVU1WDdmYkx6aGdSRFhaK3BoZytpTWNTVlozNmllR2lRSzIyTXFpam5OT0VxcDN3VE4xVGNsRTFrMDBOVXJaRWdBMHdxOUw1QUNqd1lXbWFsQWFCUT09Cg==",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlZpRzc2U1ViNENBdHBkZzQxTi9MU1dPRmVNV0tqYjdndTdkSGZMczhoTUc4alFKT01Tc050V1ZaeElYV1EzRE1CUDd6U3Y4T0RiSTVzUUdTRmtRWmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM2MjE2CWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAp1QVdxZkJQQnI0Mi9BWit3T3FQdHVWWDl6dDFoWGZLTlUwYlp4eHc5eHdrazQxajRVUG5zRURsUUxYUVExbHVTdnhNc05tZ2s5NHZ4QVNhWFhPN3dCUT09Cg==",
                                              "url":  "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.0/Nepi.Gacha.Next_1.0.0_x64-setup.exe"
                                          }
                   }
