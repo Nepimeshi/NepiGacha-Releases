@@ -1,11 +1,11 @@
 {
-    "version": "1.0.4",
-    "notes": "Nepi Gacha Next v1.0.4 performance release: character detail now fetches only the selected character's ranking rows via an entity-filtered database query, and asset/icon resolution is batched and deduplicated. NIKKE character detail drops from ~1.3 s to ~46 ms; ranking and icon-map queries are substantially faster across all games. No game package changes required.",
-    "pub_date": "2026-12-24T09:09:58Z",
+    "version": "1.0.5",
+    "notes": "Nepi Gacha Next v1.0.5 fixes game package update detection for already-installed packages: installed packageVersion is now read from pack_meta.json / game_manifest.json / schema_meta and compared against stable.json with multi-segment SemVer so same-patch updates (such as Genshin Impact 7.3.15 to 7.3.18) show Update Available, per-card Update buttons, Update All, and detailed Check for Updates summaries. Adds Cache-Control: no-cache manifest checks, post-update schedule/asset refresh, and Windows lock retries on atomic package swaps.",
+    "pub_date": "2026-12-24T22:56:44Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlJsclZBOUlaSWsreTJzNTZyWW1TODVDby8wTU91T1p2bDlOMDVpUGsvSUdqWDgxaEc1MHp5S0RGVzdNNyt3REgzcldzYW51cmtzRVU1MzNNaEZZbWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAzMzY1CWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNApJQzdsa0xtWEhGRXRoVGpsTDJUTUpIMmV5R3p1QzR6WkVkb1h6WExTYytXTWM5c3dWTWFFd3dEcnZLUlcvNFEzbjhiNGYxMWNPR0luSkdXbWszUGVBQT09Cg==",
-            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.4/Nepi.Gacha.Next_1.0.4_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QmZFLzZwdmh4dENPNEZWTTdVYWNacTJ4ZkdMN2g4clV0Sy9ydStjaWNGQm1rVWE4WFh1WmhYeG1WMCswMkRZbXY4ekU3R2Q5NnpuRnNTRFJoQktweVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyODUyCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQpsRDhLZmR5Q3dtSDJEQm45a2pZb2hPN0szS0Nia0dhL1Z0NGhqRzczdFpSUTFBaFVUMy9VaTFZeW9XRlhtM3AwNTlTMGRlVmRETlMreVNJMG52NUpBZz09Cg==",
+            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.5/Nepi.Gacha.Next_1.0.5_x64-setup.exe"
         }
     }
 }
