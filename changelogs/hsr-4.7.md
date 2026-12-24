@@ -1,15 +1,15 @@
 # Honkai: Star Rail - Patch 4.7
 
-- Package Version: `4.7.6`
+- Package Version: `4.7.18`
 - Release tag: `data-hsr-4.7`
-- SHA-256: `0b6630747a5d4bd317587b82ad21101568559f295f57b82c24705be4125d671b`
-- Size: 34,391,353 bytes
-- Uncompressed tar size: 43,868,160 bytes
+- SHA-256: `3238d43570db88f9e99c863df4c0b9450b59ebdfdab80c696aa26bf3a4cc19db`
+- Size: 34,602,756 bytes
+- Uncompressed tar size: 45,271,040 bytes
 - Schema Version: `1.7.0`
 - Minimum App Version: `1.0.0`
 - Encryption: `none`
 - Signing Key ID: `nepi-release-2026-01`
-- Released: `2026-12-21T07:50:55+00:00`
+- Released: `2026-12-24T00:25:53+00:00`
 
 ## Notes
 

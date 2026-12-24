@@ -79,8 +79,8 @@
       <div class="grid">
         <div class="card">
           <h3>Windows Desktop</h3>
-          <p><span class="badge badge-soon">Packaging Pending</span></p>
-          <p class="meta">Independent application release channel. Updates never force re-downloading installed game packs.</p>
+          <p><span class="badge badge-default">v1.0.1 Production</span></p>
+          <p class="meta">Independent application release channel. <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/next-v1.0.1">Download Windows installer</a>. Updates never force re-downloading installed game packs.</p>
         </div>
         <div class="card">
           <h3>Android</h3>
@@ -99,7 +99,7 @@
             <th>Game</th>
             <th>Patch</th>
             <th>Package</th>
-            <th>Encrypted Size</th>
+            <th>Package Size</th>
             <th>Default</th>
             <th>Release</th>
           </tr>
@@ -108,8 +108,8 @@
           <tr>
             <td><strong>Genshin Impact</strong></td>
             <td><code>7.3</code></td>
-            <td><code>7.3.1</code></td>
-            <td>1.56 MB</td>
+            <td><code>7.3.18</code></td>
+            <td>62.07 MB</td>
             <td><span class="badge badge-default">Installed</span></td>
             <td>
               <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-genshin-7.3">Release</a> ·
@@ -119,8 +119,8 @@
           <tr>
             <td><strong>Honkai: Star Rail</strong></td>
             <td><code>4.7</code></td>
-            <td><code>4.7.1</code></td>
-            <td>0.26 MB</td>
+            <td><code>4.7.18</code></td>
+            <td>34.60 MB</td>
             <td><span class="badge badge-opt">Optional</span></td>
             <td>
               <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-hsr-4.7">Release</a> ·
@@ -130,8 +130,8 @@
           <tr>
             <td><strong>Wuthering Waves</strong></td>
             <td><code>3.8</code></td>
-            <td><code>3.8.1</code></td>
-            <td>0.27 MB</td>
+            <td><code>3.8.18</code></td>
+            <td>33.01 MB</td>
             <td><span class="badge badge-opt">Optional</span></td>
             <td>
               <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-wuwa-3.8">Release</a> ·
@@ -141,12 +141,23 @@
           <tr>
             <td><strong>Zenless Zone Zero</strong></td>
             <td><code>3.4</code></td>
-            <td><code>3.4.1</code></td>
-            <td>0.30 MB</td>
+            <td><code>3.4.18</code></td>
+            <td>14.92 MB</td>
             <td><span class="badge badge-opt">Optional</span></td>
             <td>
               <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-zzz-3.4">Release</a> ·
               <a href="changelogs/zzz-3.4.md">Changelog</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Arknights: Endfield</strong></td>
+            <td><code>1.7</code></td>
+            <td><code>1.7.18</code></td>
+            <td>13.50 MB</td>
+            <td><span class="badge badge-opt">Optional</span></td>
+            <td>
+              <a href="https://github.com/Nepimeshi/NepiGacha-Releases/releases/tag/data-endfield-1.7">Release</a> ·
+              <a href="changelogs/endfield-1.7.md">Changelog</a>
             </td>
           </tr>
         </tbody>
@@ -156,12 +167,12 @@
     <section>
       <h2>Signed Update Manifest</h2>
       <div class="mono-box">
-        <div><strong>Channel:</strong> <code>stable</code> (seq <code>1</code>)</div>
+        <div><strong>Channel:</strong> <code>stable</code> (manifest seq <code>10</code>, catalog seq <code>4</code>)</div>
         <div><strong>Manifest URL:</strong> <a href="manifest/stable.json"><code>https://nepimeshi.github.io/NepiGacha-Releases/manifest/stable.json</code></a></div>
         <div><strong>Signature URL:</strong> <a href="manifest/stable.json.sig"><code>https://nepimeshi.github.io/NepiGacha-Releases/manifest/stable.json.sig</code></a></div>
         <div><strong>Schema URL:</strong> <a href="manifest/schema.json"><code>https://nepimeshi.github.io/NepiGacha-Releases/manifest/schema.json</code></a></div>
         <div><strong>Signing Key ID:</strong> <code>nepi-release-2026-01</code> (Ed25519)</div>
-        <div><strong>Package Encryption:</strong> <code>AES-256-GCM</code> (per-package key)</div>
+        <div><strong>Package Protection:</strong> Ed25519-signed <code>.npkg</code> packages; SQLCipher + DPAPI encryption applied by native installer</div>
       </div>
     </section>
 

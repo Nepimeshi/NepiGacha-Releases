@@ -1,15 +1,15 @@
 # Zenless Zone Zero - Patch 3.4
 
-- Package Version: `3.4.6`
+- Package Version: `3.4.18`
 - Release tag: `data-zzz-3.4`
-- SHA-256: `bdf1e142fca9af4970831d1b52dc170e62d90da2cf4ba8667bd30e30234a30f8`
-- Size: 14,868,327 bytes
-- Uncompressed tar size: 19,128,320 bytes
+- SHA-256: `100dccf07a753e8a6c738384a170e7995d56df02d99ca96a0217dba796a25c3f`
+- Size: 14,915,375 bytes
+- Uncompressed tar size: 19,138,560 bytes
 - Schema Version: `1.7.0`
 - Minimum App Version: `1.0.0`
 - Encryption: `none`
 - Signing Key ID: `nepi-release-2026-01`
-- Released: `2026-12-21T07:50:55+00:00`
+- Released: `2026-12-24T00:25:53+00:00`
 
 ## Notes
 
