@@ -1,11 +1,11 @@
 {
-    "version": "1.0.3",
-    "notes": "Nepi Gacha Next v1.0.3 hotfix: Alternative Teams now only includes teams featuring the selected character; unrelated teams that merely share a teammate are no longer shown as alternatives. Includes v1.0.2 fixes for uninstalled-game banners and numeric-first Recommended Stats emphasis.",
-    "pub_date": "2026-12-24T03:03:41Z",
+    "version": "1.0.4",
+    "notes": "Nepi Gacha Next v1.0.4 performance release: character detail now fetches only the selected character's ranking rows via an entity-filtered database query, and asset/icon resolution is batched and deduplicated. NIKKE character detail drops from ~1.3 s to ~46 ms; ranking and icon-map queries are substantially faster across all games. No game package changes required.",
+    "pub_date": "2026-12-24T09:09:58Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QldJcFowMEdTdG90TUFnZmJ4WW1YOXZlcG4vWjdUMTByWnc1VUtLT3p5L2xKOWJlVnZtcnpmZXV5RnAyNjRBbWNucStWYXZJSzBQOEIyQWI0bWFLa2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxMjYzCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMwpSR2luZHpCKzhsUnFKNVRPV1J4NWZGSHY0QWl0NjBSY0dNRTZIWW1uTm03V1J2Q3VHS3AvRzdnVEVRSVZMWmh4RWNVeVdPM0RFeXlCaGtVc3pYeFZBQT09Cg==",
-            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.3/Nepi.Gacha.Next_1.0.3_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlJsclZBOUlaSWsreTJzNTZyWW1TODVDby8wTU91T1p2bDlOMDVpUGsvSUdqWDgxaEc1MHp5S0RGVzdNNyt3REgzcldzYW51cmtzRVU1MzNNaEZZbWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAzMzY1CWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNApJQzdsa0xtWEhGRXRoVGpsTDJUTUpIMmV5R3p1QzR6WkVkb1h6WExTYytXTWM5c3dWTWFFd3dEcnZLUlcvNFEzbjhiNGYxMWNPR0luSkdXbWszUGVBQT09Cg==",
+            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.4/Nepi.Gacha.Next_1.0.4_x64-setup.exe"
         }
     }
 }
