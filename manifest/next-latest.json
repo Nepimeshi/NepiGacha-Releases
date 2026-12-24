@@ -1,11 +1,11 @@
 {
-    "version": "1.0.1",
-    "notes": "Nepi Gacha Next v1.0.1 (Windows x64) - Offline companion for Genshin Impact, Honkai: Star Rail, Wuthering Waves, Zenless Zone Zero, and Arknights: Endfield. Restores the Builds & Skills layout, keeps numerical Recommended Stats and compact substats, aligns Overview layouts, softens Endfield gold accents, corrects Endfield tier placement and four-piece gear loadouts, and adds signed public game packages for all five games.",
-    "pub_date": "2026-12-24T00:25:19Z",
+    "version": "1.0.2",
+    "notes": "Nepi Gacha Next v1.0.2 hotfix: shows bundled game banners on uninstalled catalog cards (including Arknights: Endfield before installation) and prioritizes source-backed numeric Recommended Stats targets over generic qualitative fallbacks (e.g. Boothill SPD and Break Effect).",
+    "pub_date": "2026-12-24T01:30:28Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlZVTGt4Wmw0Sk9WWm9ZeWJSZUxLV0pQL2pBbTBRNVY0VzRhSzVZaW5aNkFqV0pHZVJPZVI4Tnd0VG1OdnJGc3F5c0pCYlVJNUd5anN3cU01S1E4TXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcxODU5CWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpaekRXanYrTktJN0dDc2E0TGVnY0p3VzhOV3RUcnUvaWYyNFpPYkxkNHJVbHFyUFFucXBJbXAySVhVMGEvWENlc2s1ODZxVGtYeGQvUmZkZTJ6cDdEQT09Cg==",
-            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.1/Nepi.Gacha.Next_1.0.1_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlVKaHB2RUwxRkMxeFNLRnNPTWp2c3VzKzlCV24rc0JzUlJROXNuOVFXYjB4YWpYK040RGxvb3AzZ1c4bHdEdGRYWG03aWNaZk9iVnZqQVRkVThHV0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc1NjcwCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMgpuWGRYQ0d0VUdpNkZxSWVYd1dnL1crbXFGSHV4VkhCV1g1aXQvZlRtSGZRYU82TGUxNW9jSjdjYVhoZmVwK0dNbVlQTHBXN3Vic09Od0g1T0tXYVZBdz09Cg==",
+            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.2/Nepi.Gacha.Next_1.0.2_x64-setup.exe"
         }
     }
 }
