@@ -1,11 +1,11 @@
 {
-    "version": "1.0.2",
-    "notes": "Nepi Gacha Next v1.0.2 hotfix: shows bundled game banners on uninstalled catalog cards (including Arknights: Endfield before installation) and prioritizes source-backed numeric Recommended Stats targets over generic qualitative fallbacks (e.g. Boothill SPD and Break Effect).",
-    "pub_date": "2026-12-24T01:30:28Z",
+    "version": "1.0.3",
+    "notes": "Nepi Gacha Next v1.0.3 hotfix: Alternative Teams now only includes teams featuring the selected character; unrelated teams that merely share a teammate are no longer shown as alternatives. Includes v1.0.2 fixes for uninstalled-game banners and numeric-first Recommended Stats emphasis.",
+    "pub_date": "2026-12-24T03:03:41Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlVKaHB2RUwxRkMxeFNLRnNPTWp2c3VzKzlCV24rc0JzUlJROXNuOVFXYjB4YWpYK040RGxvb3AzZ1c4bHdEdGRYWG03aWNaZk9iVnZqQVRkVThHV0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc1NjcwCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMgpuWGRYQ0d0VUdpNkZxSWVYd1dnL1crbXFGSHV4VkhCV1g1aXQvZlRtSGZRYU82TGUxNW9jSjdjYVhoZmVwK0dNbVlQTHBXN3Vic09Od0g1T0tXYVZBdz09Cg==",
-            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.2/Nepi.Gacha.Next_1.0.2_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QldJcFowMEdTdG90TUFnZmJ4WW1YOXZlcG4vWjdUMTByWnc1VUtLT3p5L2xKOWJlVnZtcnpmZXV5RnAyNjRBbWNucStWYXZJSzBQOEIyQWI0bWFLa2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxMjYzCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMwpSR2luZHpCKzhsUnFKNVRPV1J4NWZGSHY0QWl0NjBSY0dNRTZIWW1uTm03V1J2Q3VHS3AvRzdnVEVRSVZMWmh4RWNVeVdPM0RFeXlCaGtVc3pYeFZBQT09Cg==",
+            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.3/Nepi.Gacha.Next_1.0.3_x64-setup.exe"
         }
     }
 }
