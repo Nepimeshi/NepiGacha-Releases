@@ -1,11 +1,11 @@
 {
-    "version": "1.0.5",
-    "notes": "Nepi Gacha Next v1.0.5 fixes game package update detection for already-installed packages: installed packageVersion is now read from pack_meta.json / game_manifest.json / schema_meta and compared against stable.json with multi-segment SemVer so same-patch updates (such as Genshin Impact 7.3.15 to 7.3.18) show Update Available, per-card Update buttons, Update All, and detailed Check for Updates summaries. Adds Cache-Control: no-cache manifest checks, post-update schedule/asset refresh, and Windows lock retries on atomic package swaps.",
-    "pub_date": "2026-12-24T22:56:44Z",
+    "version": "1.0.6",
+    "notes": "Nepi Gacha Next v1.0.6 adds automatic startup update checks on every app launch for both signed application releases (next-latest.json) and game package releases (stable.json), with a global update banner offering one-click app installation and a shortcut to Games updates. Includes all v1.0.5 package version detection and update UI fixes. Remains quiet when up to date or offline, and respects the Automatic Updates toggle in Settings.",
+    "pub_date": "2026-12-24T23:03:39Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QmZFLzZwdmh4dENPNEZWTTdVYWNacTJ4ZkdMN2g4clV0Sy9ydStjaWNGQm1rVWE4WFh1WmhYeG1WMCswMkRZbXY4ekU3R2Q5NnpuRnNTRFJoQktweVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyODUyCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQpsRDhLZmR5Q3dtSDJEQm45a2pZb2hPN0szS0Nia0dhL1Z0NGhqRzczdFpSUTFBaFVUMy9VaTFZeW9XRlhtM3AwNTlTMGRlVmRETlMreVNJMG52NUpBZz09Cg==",
-            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.5/Nepi.Gacha.Next_1.0.5_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlYzR0todWtlUlhHUFhFeTl6WGJkNUprbWNVRzB3VEFGRTl1U21lZE1aQWhXQWdNY2duVXY4WC9RRU5LNVdDWkcycnBua3ByU3RjVyt0aktZN1Y1elEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUzMjk0CWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNgpMTFBteGhpbmhZcDlZUDdBZXlxNnlDNllmTE1odDYyUFJKWTZLRzlqYmhYWmhBNGFtR0xCUWt5V2xKekR6WHg4NnAvaXlQZnZwUUtCc1oveisyN01Ddz09Cg==",
+            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.6/Nepi.Gacha.Next_1.0.6_x64-setup.exe"
         }
     }
 }

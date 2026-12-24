@@ -1,16 +1,16 @@
 {
   "manifestVersion": 1,
-  "manifestSeq": 13,
+  "manifestSeq": 14,
   "channel": "stable",
-  "updatedAt": "2026-12-24T22:56:44+00:00",
+  "updatedAt": "2026-12-24T23:03:39+00:00",
   "application": {
     "windows": {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "minimumVersion": "0.1.0-beta.1",
-      "packageUrl": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.5/Nepi.Gacha.Next_1.0.5_x64-setup.exe",
-      "sha256": "3776ca880573e3d202cb86fea2aad00cec01b978a5e64d74ee59d0759dd1f977",
-      "sizeBytes": 21746726,
-      "signatureUrl": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.5/SHA256SUMS.txt"
+      "packageUrl": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.6/Nepi.Gacha.Next_1.0.6_x64-setup.exe",
+      "sha256": "1b7cad82bbd11adcec9090bf2bb7631427a437004da150538a0ced27c6df2af2",
+      "sizeBytes": 21747816,
+      "signatureUrl": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.6/SHA256SUMS.txt"
     },
     "android": null
   },
@@ -117,5 +117,5 @@
     }
   },
   "signingKeyId": "nepi-release-2026-01",
-  "signature": "Xn9+8EnuGVhCSTSfLgBekoUnEFTw8ImUUy/MT7kJGMh6PuqR9DXqy3982K1fzVenb3e/96z/jv9bAccc2BBPCQ=="
+  "signature": "z3lA6gdXqiV2qTYzApqvRQPqKchCZEcQ3gIfR6pHQaP/ECFPBgUQhlakh3h3g/so45LkuZzbC6s4+MMQfc62Cg=="
 }
