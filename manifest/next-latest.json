@@ -1,11 +1,11 @@
 {
-    "version": "1.0.6",
-    "notes": "Nepi Gacha Next v1.0.6 adds automatic startup update checks on every app launch for both signed application releases (next-latest.json) and game package releases (stable.json), with a global update banner offering one-click app installation and a shortcut to Games updates. Includes all v1.0.5 package version detection and update UI fixes. Remains quiet when up to date or offline, and respects the Automatic Updates toggle in Settings.",
-    "pub_date": "2026-12-24T23:03:39Z",
+    "version": "1.0.7",
+    "notes": "NepiGacha v1.0.7 — Full 14-game soft-coded catalog release. Adds Arknights, Blue Archive (171 raid teams, clean finished gear), Limbus Company (189 meta teams, cleaned E.G.O. text), Reverse: 1999 (148 teams), Silver Palace, Epic Seven (skill-verified Kit Counters + 4+2 multi-set slot icons), GFL2, NIKKE, and NTE. Removes 400-row query cap, fixes pluralization and empty module placeholders.",
+    "pub_date": "2026-12-25T12:20:44Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlYzR0todWtlUlhHUFhFeTl6WGJkNUprbWNVRzB3VEFGRTl1U21lZE1aQWhXQWdNY2duVXY4WC9RRU5LNVdDWkcycnBua3ByU3RjVyt0aktZN1Y1elEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUzMjk0CWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNgpMTFBteGhpbmhZcDlZUDdBZXlxNnlDNllmTE1odDYyUFJKWTZLRzlqYmhYWmhBNGFtR0xCUWt5V2xKekR6WHg4NnAvaXlQZnZwUUtCc1oveisyN01Ddz09Cg==",
-            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.6/Nepi.Gacha.Next_1.0.6_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlhXYW1vMTRvV3hUV3hHWFA0TnlNTDZOSER2RVlEMlB1SEhSeUxOYVBHTXBOcUNhUkpwWS9teDF6cERPV0Z6RVc3WG5vUnYrcjlHUFlGdnBhUWZxNndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxMjQ0CWZpbGU6TmVwaUdhY2hhXzEuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNwpicU9lTUZCeEZSVGxDSHprL1pRVS9xbWRrRk5YeWFReEVnTGN4bXdFU1BobCtaYlhrY1BlRHpQWUsrbGUzMGxGQUREaERmaFBPWW5aK3FVRHFvWWZDQT09Cg==",
+            "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.7/NepiGacha_1.0.7_x64-setup.exe"
         }
     }
 }
