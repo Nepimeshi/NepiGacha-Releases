@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.8",
-    "notes":  "NepiGacha v1.0.8 — Removed internal DB Inspector tool from the public build.",
-    "pub_date":  "2026-12-25T22:48:58Z",
+    "version":  "1.0.9",
+    "notes":  "NepiGacha v1.0.9 — Fixed auto-updater install path so updating from v1.0.6 replaces the existing installation cleanly instead of installing side-by-side.",
+    "pub_date":  "2026-12-25T22:53:47Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlFKa01xSzFXWW9MbmhCN1hhaVUzYWg4cFdnRk5yZG1aL2F2cHNGcXNjVUpEbkpCWVdZU3JreE1jdFhCNm91bUE3U2Z3WXFRWVVOQS9kUnMycDVJYXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM4NzY0CWZpbGU6TmVwaUdhY2hhXzEuMC44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOApNMFQwTmRuZ1N2OHRyckRyMGZib0Y2eHMrKzdBVEl0cGcvTkRsS2xQQitUbVpydVlRMFJucTlKUXlZcmI0d2puUFdWTkhCRkN2cWVRNXRQbEhDdFdBdz09Cg==",
-                                             "url":  "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.8/NepiGacha_1.0.8_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlZtRmdLbUhLRjdmRkdRTmdRVittVXdQbWdFd29PR3pEcUNHM011cFc2SGlYNU9ZMitDNFZGaWhTZkxveUxPcUdyMUZjd1ZjN0MvWVBZdHlDTmZtMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM5MTIxCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOQpzYUlRakFwT3NKQURweE9PNVNncGl6R3FwS25DVzNyRkxYcDlhUEVXZVpmTUZiSHhsUk9ZcERwMExudk5lcmdaM3dpVmk2dDdkT0ovUjFwYkh0SHdEQT09Cg==",
+                                             "url":  "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.9/Nepi.Gacha.Next_1.0.9_x64-setup.exe"
                                          }
                   }
 }
