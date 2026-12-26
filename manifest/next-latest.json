@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.9",
-    "notes":  "NepiGacha v1.0.9 — Fixed auto-updater install path so updating from v1.0.6 replaces the existing installation cleanly instead of installing side-by-side.",
-    "pub_date":  "2026-12-25T22:53:47Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlZtRmdLbUhLRjdmRkdRTmdRVittVXdQbWdFd29PR3pEcUNHM011cFc2SGlYNU9ZMitDNFZGaWhTZkxveUxPcUdyMUZjd1ZjN0MvWVBZdHlDTmZtMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM5MTIxCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMC45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuOQpzYUlRakFwT3NKQURweE9PNVNncGl6R3FwS25DVzNyRkxYcDlhUEVXZVpmTUZiSHhsUk9ZcERwMExudk5lcmdaM3dpVmk2dDdkT0ovUjFwYkh0SHdEQT09Cg==",
-                                             "url":  "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.0.9/Nepi.Gacha.Next_1.0.9_x64-setup.exe"
-                                         }
-                  }
+  "version": "1.1.0",
+  "notes": "NepiGacha v1.1.0 — Rewritten original factual character summaries across all 14 games (no verbatim third-party prose or site mentions), fan-project disclaimer, and Synergy badge punctuation fix.",
+  "pub_date": "2026-12-26T02:19:19Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHd6RnJkTkw4QlJPZU5YT3h1VTlPWVhVZVp0Y0I5NmhkaUJiOWRFWVVKUzFnT1pieVl1SkVlWCsrODBTd3F2bld2OEg3dE1NaWQ3WEFLMDRlc0VWaXhrSWk0Wno0RndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjUxMDIzCWZpbGU6TmVwaSBHYWNoYSBOZXh0XzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMAorWWUyb2hNV3l5bVJ2YnpJZWFLblpHdk9KcjJMakJaNjNlb1J5K2lVczR0NlFBeDBzL3pjdGhzbmZ0dW1wb0JpN1BsYUsrd1ExbXhBNW1UZHE2UHBEZz09Cg==",
+      "url": "https://github.com/Nepimeshi/NepiGacha-Releases/releases/download/next-v1.1.0/Nepi.Gacha.Next_1.1.0_x64-setup.exe"
+    }
+  }
 }
